@@ -347,8 +347,8 @@ charge_to_count_c[ch_c7] = st_c7;
     // Sort by charge (ascending)
     sort(present_charges_c.begin(), present_charges_c.end());
     
-    // Step 3: Output with fixed symbols A, B, C, D, E, F
-    char fixed_symbols_c[] = {'A', 'B', 'C', 'D', 'E', 'F', 'F'};
+    // Step 3: Output with fixed symbols A, B, C, D, E, F, G
+    char fixed_symbols_c[] = {'A', 'B', 'C', 'D', 'E', 'F', 'G'};
     for (size_t i = 0; i < present_charges_c.size() && i < COMP_C; i++) {
         fprintf(fp, "%c%d+%d ", fixed_symbols_c[i], present_charges_c[i].second, present_charges_c[i].first);
     }
