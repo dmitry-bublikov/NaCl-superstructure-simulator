@@ -1,0 +1,46 @@
+Independent Cartesian neighbor lists: [[3, 0, 3, 0, 0, 3], [0, 1, 0, 1, 1, 0], [1, 2, 1, 2, 2, 1], [2, 3, 2, 3, 3, 2]]
+Oracle: 1,048,576 assignments; 11,550 histogram pairs; 333 neutral; max threshold=36
+D=0, threads=1: 935 accepted (28 neutral), exact match
+D=1, threads=1: 935 accepted (28 neutral), exact match
+D=2, threads=1: 935 accepted (28 neutral), exact match
+D=3, threads=1: 2498 accepted (166 neutral), exact match
+D=4, threads=1: 2498 accepted (166 neutral), exact match
+D=5, threads=1: 2498 accepted (166 neutral), exact match
+D=6, threads=1: 4392 accepted (290 neutral), exact match
+D=7, threads=1: 4392 accepted (290 neutral), exact match
+D=8, threads=1: 4392 accepted (290 neutral), exact match
+D=9, threads=1: 5906 accepted (323 neutral), exact match
+D=10, threads=1: 5906 accepted (323 neutral), exact match
+D=11, threads=1: 5906 accepted (323 neutral), exact match
+D=12, threads=1: 7475 accepted (333 neutral), exact match
+D=13, threads=1: 7475 accepted (333 neutral), exact match
+D=14, threads=1: 7475 accepted (333 neutral), exact match
+D=15, threads=1: 8643 accepted (333 neutral), exact match
+D=16, threads=1: 8643 accepted (333 neutral), exact match
+D=17, threads=1: 8643 accepted (333 neutral), exact match
+D=18, threads=1: 9728 accepted (333 neutral), exact match
+D=19, threads=1: 9728 accepted (333 neutral), exact match
+D=20, threads=1: 9728 accepted (333 neutral), exact match
+D=21, threads=1: 10383 accepted (333 neutral), exact match
+D=22, threads=1: 10383 accepted (333 neutral), exact match
+D=23, threads=1: 10383 accepted (333 neutral), exact match
+D=24, threads=1: 10962 accepted (333 neutral), exact match
+D=25, threads=1: 10962 accepted (333 neutral), exact match
+D=26, threads=1: 10962 accepted (333 neutral), exact match
+D=27, threads=1: 11221 accepted (333 neutral), exact match
+D=28, threads=1: 11221 accepted (333 neutral), exact match
+D=29, threads=1: 11221 accepted (333 neutral), exact match
+D=30, threads=1: 11442 accepted (333 neutral), exact match
+D=31, threads=1: 11442 accepted (333 neutral), exact match
+D=32, threads=1: 11442 accepted (333 neutral), exact match
+D=33, threads=1: 11502 accepted (333 neutral), exact match
+D=34, threads=1: 11502 accepted (333 neutral), exact match
+D=35, threads=1: 11502 accepted (333 neutral), exact match
+D=36, threads=1: 11550 accepted (333 neutral), exact match
+D=0, threads=4: 935 accepted (28 neutral), exact match
+D=1, threads=4: 935 accepted (28 neutral), exact match
+D=2, threads=4: 935 accepted (28 neutral), exact match
+D=3, threads=4: 2498 accepted (166 neutral), exact match
+D=36, threads=4: 11550 accepted (333 neutral), exact match
+D=100000000, threads=4: 11550 accepted (333 neutral), exact match
+All HNF 7 exhaustive tests passed.

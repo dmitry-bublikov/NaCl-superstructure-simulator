@@ -1,0 +1,150 @@
+HNF 38 — validation report
+GCC 14.2.0 / Linux, C++17
+Full build: 30 translation units, PASS
+Independent oracle: full neutral pairs + deterministic nonneutral sample.
+CELL 38 a: 24731 histogram pairs; neutral=24512; nonneutral sample=219; neighbor permutations=38440096
+D all neutral
+0 53 51
+1 913 905
+2 6781 6769
+3 12502 12474
+4 17437 17388
+5 20593 20535
+6 22441 22370
+7 23429 23344
+8 23995 23897
+9 24312 24197
+10 24487 24359
+11 24585 24440
+12 24641 24489
+13 24663 24504
+14 24674 24509
+15 24685 24512
+16 24698 24512
+17 24707 24512
+18 24714 24512
+19 24720 24512
+20 24720 24512
+21 24721 24512
+22 24723 24512
+23 24723 24512
+24 24725 24512
+25 24727 24512
+26 24730 24512
+27 24730 24512
+28 24731 24512
+29 24731 24512
+30 24731 24512
+31 24731 24512
+32 24731 24512
+33 24731 24512
+34 24731 24512
+35 24731 24512
+36 24731 24512
+37 24731 24512
+38 24731 24512
+39 24731 24512
+40 24731 24512
+41 24731 24512
+42 24731 24512
+Checks (D=0..42 and 100000000): 1088164; mismatches=0
+CELL 38 c: 24639 histogram pairs; neutral=24512; nonneutral sample=127; neighbor permutations=262144
+D all neutral
+0 8 8
+1 37 37
+2 215 215
+3 464 464
+4 745 745
+5 1114 1114
+6 1688 1688
+7 2228 2228
+8 2948 2948
+9 3669 3668
+10 4373 4372
+11 4956 4955
+12 6436 6435
+13 7398 7396
+14 8438 8435
+15 9282 9276
+16 10079 10069
+17 10726 10713
+18 12983 12967
+19 14091 14073
+20 15162 15142
+21 15991 15967
+22 16756 16729
+23 17353 17320
+24 19989 19942
+25 21022 20974
+26 21974 21920
+27 22694 22636
+28 23346 23279
+29 23842 23768
+30 24275 24192
+31 24413 24328
+32 24515 24421
+33 24571 24467
+34 24604 24495
+35 24617 24508
+36 24627 24512
+37 24635 24512
+38 24638 24512
+39 24638 24512
+40 24638 24512
+41 24638 24512
+42 24639 24512
+Checks (D=0..42 and 100000000): 1084116; mismatches=0
+
+Independent oracle timing:
+real 10.99
+user 10.67
+sys 0.31
+
+CLI integration:
+CELL 38 a D=0: 51/24512; 1/4 threads exact match
+CELL 38 a D=1: 905/24512; 1/4 threads exact match
+CELL 38 a D=2: 6769/24512; 1/4 threads exact match
+CELL 38 a D=3: 12474/24512; 1/4 threads exact match
+CELL 38 a D=13: 24504/24512; 1/4 threads exact match
+CELL 38 a D=42: 24512/24512; 1/4 threads exact match
+CELL 38 c D=0: 8/24512; 1/4 threads exact match
+CELL 38 c D=1: 37/24512; 1/4 threads exact match
+CELL 38 c D=2: 215/24512; 1/4 threads exact match
+CELL 38 c D=3: 464/24512; 1/4 threads exact match
+CELL 38 c D=13: 7396/24512; 1/4 threads exact match
+CELL 38 c D=42: 24512/24512; 1/4 threads exact match
+Example local_balance_14_5_0_a: exact match 1/4 threads
+Example local_balance_14_5_0_c: exact match 1/4 threads
+Example local_balance_18_6_0_a: exact match 1/4 threads
+Example local_balance_18_6_0_c: exact match 1/4 threads
+Example local_balance_19_6_0_a: exact match 1/4 threads
+Example local_balance_19_6_0_c: exact match 1/4 threads
+Example local_balance_21_6_0_a: exact match 1/4 threads
+Example local_balance_21_6_0_c: exact match 1/4 threads
+Example local_balance_24_7_0_a: exact match 1/4 threads
+Example local_balance_24_7_0_c: exact match 1/4 threads
+Example local_balance_25_7_0_a: exact match 1/4 threads
+Example local_balance_25_7_0_c: exact match 1/4 threads
+Example local_balance_27_8_0_a: exact match 1/4 threads
+Example local_balance_27_8_0_c: exact match 1/4 threads
+Example local_balance_29_8_0_a: exact match 1/4 threads
+Example local_balance_29_8_0_c: exact match 1/4 threads
+Example local_balance_30_8_0_a: exact match 1/4 threads
+Example local_balance_30_8_0_c: exact match 1/4 threads
+Example local_balance_31_8_0_a: exact match 1/4 threads
+Example local_balance_31_8_0_c: exact match 1/4 threads
+Example local_balance_35_8_0_a: exact match 1/4 threads
+Example local_balance_35_8_0_c: exact match 1/4 threads
+Example local_balance_38_9_0_a: exact match 1/4 threads
+Example local_balance_38_9_0_c: exact match 1/4 threads
+Example local_balance_53_32_0_a: exact match 1/4 threads
+Example local_balance_53_32_0_c: exact match 1/4 threads
+Example local_balance_7_4_0_a: exact match 1/4 threads
+Example local_balance_7_4_0_c: exact match 1/4 threads
+Missing direction, wrong N and negative D rejected.
+real 13.71
+user 13.36
+sys 4.37
+
+Total solver comparisons: 2172280; mismatches=0.
+MSVC and peak memory not tested; nonneutral test is sampled.

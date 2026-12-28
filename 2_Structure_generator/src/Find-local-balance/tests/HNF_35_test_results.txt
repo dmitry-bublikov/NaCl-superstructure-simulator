@@ -1,0 +1,138 @@
+GCC 14.2.0, Linux, C++17
+Independent test: full neutral histograms + deterministic nonneutral sample.
+Exact weighted matrix equivalence HNF 30 / HNF 35: PASS
+CELL 35 a: 12860 histogram pairs; neutral=12171; nonneutral sample=689; neighbor permutations=5333398
+D all neutral
+0 44 13
+1 338 274
+2 3661 3559
+3 7231 7093
+4 10121 9947
+5 10996 10789
+6 11998 11752
+7 12221 11938
+8 12422 12098
+9 12476 12117
+10 12553 12150
+11 12592 12153
+12 12653 12170
+13 12683 12171
+14 12712 12171
+15 12730 12171
+16 12758 12171
+17 12769 12171
+18 12787 12171
+19 12801 12171
+20 12818 12171
+21 12825 12171
+22 12831 12171
+23 12840 12171
+24 12847 12171
+25 12850 12171
+26 12855 12171
+27 12856 12171
+28 12858 12171
+29 12858 12171
+30 12860 12171
+31 12860 12171
+32 12860 12171
+33 12860 12171
+34 12860 12171
+35 12860 12171
+36 12860 12171
+37 12860 12171
+38 12860 12171
+39 12860 12171
+40 12860 12171
+41 12860 12171
+42 12860 12171
+Checks (D=0..42 and 100000000): 565840; mismatches=0
+CELL 35 c: 12386 histogram pairs; neutral=12171; nonneutral sample=215; neighbor permutations=65536
+D all neutral
+0 5 5
+1 29 29
+2 260 259
+3 584 583
+4 874 873
+5 1041 1040
+6 1583 1582
+7 1972 1971
+8 2548 2545
+9 2801 2796
+10 3148 3140
+11 3251 3243
+12 4460 4448
+13 5016 4999
+14 5625 5605
+15 5767 5741
+16 6111 6079
+17 6171 6138
+18 7833 7784
+19 8358 8302
+20 8868 8803
+21 8945 8874
+22 9236 9158
+23 9272 9192
+24 11021 10929
+25 11454 11345
+26 11832 11709
+27 11878 11746
+28 12104 11964
+29 12134 11984
+30 12311 12139
+31 12332 12151
+32 12353 12165
+33 12359 12165
+34 12375 12169
+35 12377 12169
+36 12385 12171
+37 12385 12171
+38 12385 12171
+39 12385 12171
+40 12385 12171
+41 12385 12171
+42 12386 12171
+Checks (D=0..42 and 100000000): 544984; mismatches=0
+
+Full CLI build: 28 C++ source files, exit 0. Registry: 26 solvers.
+CELL 35 a D=0: 13/12171; 1/4 threads and HNF 30 exact match
+CELL 35 a D=1: 274/12171; 1/4 threads and HNF 30 exact match
+CELL 35 a D=2: 3559/12171; 1/4 threads and HNF 30 exact match
+CELL 35 a D=3: 7093/12171; 1/4 threads and HNF 30 exact match
+CELL 35 a D=13: 12171/12171; 1/4 threads and HNF 30 exact match
+CELL 35 a D=42: 12171/12171; 1/4 threads and HNF 30 exact match
+CELL 35 c D=0: 5/12171; 1/4 threads and HNF 30 exact match
+CELL 35 c D=1: 29/12171; 1/4 threads and HNF 30 exact match
+CELL 35 c D=2: 259/12171; 1/4 threads and HNF 30 exact match
+CELL 35 c D=3: 583/12171; 1/4 threads and HNF 30 exact match
+CELL 35 c D=13: 4999/12171; 1/4 threads and HNF 30 exact match
+CELL 35 c D=42: 12171/12171; 1/4 threads and HNF 30 exact match
+Example local_balance_14_5_0_a: exact match 1/4 threads
+Example local_balance_14_5_0_c: exact match 1/4 threads
+Example local_balance_18_6_0_a: exact match 1/4 threads
+Example local_balance_18_6_0_c: exact match 1/4 threads
+Example local_balance_19_6_0_a: exact match 1/4 threads
+Example local_balance_19_6_0_c: exact match 1/4 threads
+Example local_balance_21_6_0_a: exact match 1/4 threads
+Example local_balance_21_6_0_c: exact match 1/4 threads
+Example local_balance_24_7_0_a: exact match 1/4 threads
+Example local_balance_24_7_0_c: exact match 1/4 threads
+Example local_balance_25_7_0_a: exact match 1/4 threads
+Example local_balance_25_7_0_c: exact match 1/4 threads
+Example local_balance_27_8_0_a: exact match 1/4 threads
+Example local_balance_27_8_0_c: exact match 1/4 threads
+Example local_balance_29_8_0_a: exact match 1/4 threads
+Example local_balance_29_8_0_c: exact match 1/4 threads
+Example local_balance_30_8_0_a: exact match 1/4 threads
+Example local_balance_30_8_0_c: exact match 1/4 threads
+Example local_balance_31_8_0_a: exact match 1/4 threads
+Example local_balance_31_8_0_c: exact match 1/4 threads
+Example local_balance_35_8_0_a: exact match 1/4 threads
+Example local_balance_35_8_0_c: exact match 1/4 threads
+Example local_balance_53_32_0_a: exact match 1/4 threads
+Example local_balance_53_32_0_c: exact match 1/4 threads
+Example local_balance_7_4_0_a: exact match 1/4 threads
+Example local_balance_7_4_0_c: exact match 1/4 threads
+Missing direction, wrong N and negative D rejected.
+
+MSVC and full user dataset performance not tested. Nonneutral pairs sampled.

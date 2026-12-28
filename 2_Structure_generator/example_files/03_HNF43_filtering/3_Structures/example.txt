@@ -1,0 +1,2 @@
+for 21_32_12_43_0_a_assigned__A6+1_B6+3__X12-2.txt
+gen-structures.exe local_balance_21_32_12_43_0_a_assigned.txt

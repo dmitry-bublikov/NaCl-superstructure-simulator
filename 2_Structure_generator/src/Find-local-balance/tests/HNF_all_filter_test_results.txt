@@ -1,0 +1,123 @@
+GCC C++17 -O2 -pthread: full build of 50 specialized solvers: PASS
+PASS HNF 53, N=32: 198 comparisons
+PASS HNF 52, N=20: 270 comparisons
+PASS HNF 49, N=16: 342 comparisons
+PASS HNF 48, N=14: 342 comparisons
+PASS HNF 47, N=13: 324 comparisons
+PASS HNF 43, N=12: 342 comparisons
+PASS HNF 44, N=12: 342 comparisons
+PASS HNF 45, N=12: 342 comparisons
+PASS HNF 46, N=12: 342 comparisons
+PASS HNF 42, N=10: 342 comparisons
+PASS HNF 38, N=9: 324 comparisons
+PASS HNF 39, N=9: 324 comparisons
+PASS HNF 40, N=9: 324 comparisons
+PASS HNF 27, N=8: 342 comparisons
+PASS HNF 29, N=8: 342 comparisons
+PASS HNF 30, N=8: 342 comparisons
+PASS HNF 31, N=8: 342 comparisons
+PASS HNF 35, N=8: 342 comparisons
+PASS HNF 24, N=7: 270 comparisons
+PASS HNF 25, N=7: 270 comparisons
+PASS HNF 18, N=6: 288 comparisons
+PASS HNF 19, N=6: 288 comparisons
+PASS HNF 21, N=6: 288 comparisons
+PASS HNF 14, N=5: 216 comparisons
+PASS HNF 7, N=4: 234 comparisons
+PASS 7722 comparisons across 25 parents, both centres, 3 D values, default/all/manual.
+PASS: 44 compositions, both centres, five D values, four exclusion modes; 1760 oracle comparisons; legacy registry and HNF 53 checked.
+PASS: standalone filter: 25 parents; 55 assigned periods; 162 translation subgroups.
+HNF 43: 924 assignments, 20 balanced, 18 retained; HNF 2: 2, HNF 20: 18.
+Independent Cartesian neighbor lists: [[3, 0, 3, 0, 0, 3], [0, 1, 0, 1, 1, 0], [1, 2, 1, 2, 2, 1], [2, 3, 2, 3, 3, 2]]
+Oracle: 1,048,576 assignments; 11,550 histogram pairs; 333 neutral; max threshold=36
+D=0, threads=1: 935 accepted (28 neutral), exact match
+D=1, threads=1: 935 accepted (28 neutral), exact match
+D=2, threads=1: 935 accepted (28 neutral), exact match
+D=3, threads=1: 2498 accepted (166 neutral), exact match
+D=4, threads=1: 2498 accepted (166 neutral), exact match
+D=5, threads=1: 2498 accepted (166 neutral), exact match
+D=6, threads=1: 4392 accepted (290 neutral), exact match
+D=7, threads=1: 4392 accepted (290 neutral), exact match
+D=8, threads=1: 4392 accepted (290 neutral), exact match
+D=9, threads=1: 5906 accepted (323 neutral), exact match
+D=10, threads=1: 5906 accepted (323 neutral), exact match
+D=11, threads=1: 5906 accepted (323 neutral), exact match
+D=12, threads=1: 7475 accepted (333 neutral), exact match
+D=13, threads=1: 7475 accepted (333 neutral), exact match
+D=14, threads=1: 7475 accepted (333 neutral), exact match
+D=15, threads=1: 8643 accepted (333 neutral), exact match
+D=16, threads=1: 8643 accepted (333 neutral), exact match
+D=17, threads=1: 8643 accepted (333 neutral), exact match
+D=18, threads=1: 9728 accepted (333 neutral), exact match
+D=19, threads=1: 9728 accepted (333 neutral), exact match
+D=20, threads=1: 9728 accepted (333 neutral), exact match
+D=21, threads=1: 10383 accepted (333 neutral), exact match
+D=22, threads=1: 10383 accepted (333 neutral), exact match
+D=23, threads=1: 10383 accepted (333 neutral), exact match
+D=24, threads=1: 10962 accepted (333 neutral), exact match
+D=25, threads=1: 10962 accepted (333 neutral), exact match
+D=26, threads=1: 10962 accepted (333 neutral), exact match
+D=27, threads=1: 11221 accepted (333 neutral), exact match
+D=28, threads=1: 11221 accepted (333 neutral), exact match
+D=29, threads=1: 11221 accepted (333 neutral), exact match
+D=30, threads=1: 11442 accepted (333 neutral), exact match
+D=31, threads=1: 11442 accepted (333 neutral), exact match
+D=32, threads=1: 11442 accepted (333 neutral), exact match
+D=33, threads=1: 11502 accepted (333 neutral), exact match
+D=34, threads=1: 11502 accepted (333 neutral), exact match
+D=35, threads=1: 11502 accepted (333 neutral), exact match
+D=36, threads=1: 11550 accepted (333 neutral), exact match
+D=0, threads=4: 935 accepted (28 neutral), exact match
+D=1, threads=4: 935 accepted (28 neutral), exact match
+D=2, threads=4: 935 accepted (28 neutral), exact match
+D=3, threads=4: 2498 accepted (166 neutral), exact match
+D=36, threads=4: 11550 accepted (333 neutral), exact match
+D=100000000, threads=4: 11550 accepted (333 neutral), exact match
+All HNF 7 exhaustive tests passed.
+Independent Cartesian neighbor lists: [[0, 0, 4, 1, 1, 4], [1, 1, 0, 2, 2, 0], [2, 2, 1, 3, 3, 1], [3, 3, 2, 4, 4, 2], [4, 4, 3, 0, 0, 3]]
+Oracle: 33,554,432 assignments; 44,352 histogram pairs; 958 neutral; max threshold=36
+D=0, threads=1: 2342 accepted (21 neutral), exact match
+D=1, threads=1: 2342 accepted (21 neutral), exact match
+D=2, threads=1: 6564 accepted (268 neutral), exact match
+D=3, threads=1: 6564 accepted (268 neutral), exact match
+D=4, threads=1: 11049 accepted (644 neutral), exact match
+D=5, threads=1: 11049 accepted (644 neutral), exact match
+D=6, threads=1: 15941 accepted (864 neutral), exact match
+D=7, threads=1: 15941 accepted (864 neutral), exact match
+D=8, threads=1: 20444 accepted (938 neutral), exact match
+D=9, threads=1: 20444 accepted (938 neutral), exact match
+D=10, threads=1: 24703 accepted (952 neutral), exact match
+D=11, threads=1: 24703 accepted (952 neutral), exact match
+D=12, threads=1: 28838 accepted (958 neutral), exact match
+D=13, threads=1: 28838 accepted (958 neutral), exact match
+D=14, threads=1: 32318 accepted (958 neutral), exact match
+D=15, threads=1: 32318 accepted (958 neutral), exact match
+D=16, threads=1: 35292 accepted (958 neutral), exact match
+D=17, threads=1: 35292 accepted (958 neutral), exact match
+D=18, threads=1: 37932 accepted (958 neutral), exact match
+D=19, threads=1: 37932 accepted (958 neutral), exact match
+D=20, threads=1: 39888 accepted (958 neutral), exact match
+D=21, threads=1: 39888 accepted (958 neutral), exact match
+D=22, threads=1: 41350 accepted (958 neutral), exact match
+D=23, threads=1: 41350 accepted (958 neutral), exact match
+D=24, threads=1: 42555 accepted (958 neutral), exact match
+D=25, threads=1: 42555 accepted (958 neutral), exact match
+D=26, threads=1: 43262 accepted (958 neutral), exact match
+D=27, threads=1: 43262 accepted (958 neutral), exact match
+D=28, threads=1: 43718 accepted (958 neutral), exact match
+D=29, threads=1: 43718 accepted (958 neutral), exact match
+D=30, threads=1: 44070 accepted (958 neutral), exact match
+D=31, threads=1: 44070 accepted (958 neutral), exact match
+D=32, threads=1: 44223 accepted (958 neutral), exact match
+D=33, threads=1: 44223 accepted (958 neutral), exact match
+D=34, threads=1: 44289 accepted (958 neutral), exact match
+D=35, threads=1: 44289 accepted (958 neutral), exact match
+D=36, threads=1: 44352 accepted (958 neutral), exact match
+D=0, threads=4: 2342 accepted (21 neutral), exact match
+D=1, threads=4: 2342 accepted (21 neutral), exact match
+D=2, threads=4: 6564 accepted (268 neutral), exact match
+D=3, threads=4: 6564 accepted (268 neutral), exact match
+D=36, threads=4: 44352 accepted (958 neutral), exact match
+D=100000000, threads=4: 44352 accepted (958 neutral), exact match
+All HNF 14 exhaustive tests passed: 1,907,136 line checks.
+MSVC build and production performance not tested for this revision.

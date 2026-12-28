@@ -1,0 +1,201 @@
+HNF 45 validation — GCC 14.2.0, C++17, Linux
+Build: g++ -O3 -std=c++17 -pthread -I. main.cpp HNF_common.cpp HNF/*.cpp -o find-local-balance
+42 translation units compiled successfully. --list:
+CELL 7, N=4, center=a
+CELL 7, N=4, center=c
+CELL 14, N=5, center=a
+CELL 14, N=5, center=c
+CELL 18, N=6, center=a
+CELL 18, N=6, center=c
+CELL 19, N=6, center=a
+CELL 19, N=6, center=c
+CELL 21, N=6, center=a
+CELL 21, N=6, center=c
+CELL 24, N=7, center=a
+CELL 24, N=7, center=c
+CELL 25, N=7, center=a
+CELL 25, N=7, center=c
+CELL 27, N=8, center=a
+CELL 27, N=8, center=c
+CELL 29, N=8, center=a
+CELL 29, N=8, center=c
+CELL 30, N=8, center=a
+CELL 30, N=8, center=c
+CELL 31, N=8, center=a
+CELL 31, N=8, center=c
+CELL 35, N=8, center=a
+CELL 35, N=8, center=c
+CELL 38, N=9, center=a
+CELL 38, N=9, center=c
+CELL 39, N=9, center=a
+CELL 39, N=9, center=c
+CELL 40, N=9, center=a
+CELL 40, N=9, center=c
+CELL 42, N=10, center=a
+CELL 42, N=10, center=c
+CELL 43, N=12, center=a
+CELL 43, N=12, center=c
+CELL 44, N=12, center=a
+CELL 44, N=12, center=c
+CELL 45, N=12, center=a
+CELL 45, N=12, center=c
+CELL 53, N=32, center=a
+CELL 53, N=32, center=c
+
+Independent oracle (all neutral D=0; 127 arbitrary-D pairs with <=150000 distinct permutations per sublattice):
+Neutral histogram pairs: 149844
+Strict mode a: 31 / 149844 accepted, mismatches=0
+Strict mode c: 5 / 149844 accepted, mismatches=0
+Arbitrary D sample: 127 pairs; neutral=75, nonneutral=52
+Sample mode a: 5588 checks, mismatches=0
+D / sample accepted
+0 7
+1 9
+2 31
+3 52
+4 69
+5 82
+6 94
+7 99
+8 104
+9 105
+10 112
+11 113
+12 114
+13 114
+14 115
+15 115
+16 116
+17 118
+18 121
+19 122
+20 123
+21 124
+22 124
+23 124
+24 126
+25 126
+26 126
+27 126
+28 127
+29 127
+30 127
+31 127
+32 127
+33 127
+34 127
+35 127
+36 127
+37 127
+38 127
+39 127
+40 127
+41 127
+42 127
+Sample mode c: 5588 checks, mismatches=0
+D / sample accepted
+0 2
+1 3
+2 6
+3 7
+4 8
+5 8
+6 13
+7 14
+8 14
+9 16
+10 22
+11 22
+12 33
+13 37
+14 41
+15 43
+16 47
+17 48
+18 58
+19 61
+20 64
+21 65
+22 71
+23 72
+24 91
+25 96
+26 97
+27 105
+28 110
+29 112
+30 121
+31 122
+32 123
+33 124
+34 125
+35 126
+36 126
+37 126
+38 126
+39 126
+40 127
+41 127
+42 127
+Total comparisons: 310864; mismatches=0
+
+Integration: exact sets (1 and 4 threads)
+CELL 45 a D=0: 31/149844, exact oracle set, 1/4 threads
+CELL 45 a D=0: 7/127 sample, exact oracle set, 1/4 threads
+CELL 45 a D=1: 9/127 sample, exact oracle set, 1/4 threads
+CELL 45 a D=2: 31/127 sample, exact oracle set, 1/4 threads
+CELL 45 a D=3: 52/127 sample, exact oracle set, 1/4 threads
+CELL 45 a D=13: 114/127 sample, exact oracle set, 1/4 threads
+CELL 45 a D=42: 127/127 sample, exact oracle set, 1/4 threads
+CELL 45 a D=100000000: 127/127 sample, exact oracle set, 1/4 threads
+CELL 45 c D=0: 5/149844, exact oracle set, 1/4 threads
+CELL 45 c D=0: 2/127 sample, exact oracle set, 1/4 threads
+CELL 45 c D=1: 3/127 sample, exact oracle set, 1/4 threads
+CELL 45 c D=2: 6/127 sample, exact oracle set, 1/4 threads
+CELL 45 c D=3: 7/127 sample, exact oracle set, 1/4 threads
+CELL 45 c D=13: 37/127 sample, exact oracle set, 1/4 threads
+CELL 45 c D=42: 127/127 sample, exact oracle set, 1/4 threads
+CELL 45 c D=100000000: 127/127 sample, exact oracle set, 1/4 threads
+Example local_balance_14_5_0_a: exact match 1/4 threads
+Example local_balance_14_5_0_c: exact match 1/4 threads
+Example local_balance_18_6_0_a: exact match 1/4 threads
+Example local_balance_18_6_0_c: exact match 1/4 threads
+Example local_balance_19_6_0_a: exact match 1/4 threads
+Example local_balance_19_6_0_c: exact match 1/4 threads
+Example local_balance_21_6_0_a: exact match 1/4 threads
+Example local_balance_21_6_0_c: exact match 1/4 threads
+Example local_balance_24_7_0_a: exact match 1/4 threads
+Example local_balance_24_7_0_c: exact match 1/4 threads
+Example local_balance_25_7_0_a: exact match 1/4 threads
+Example local_balance_25_7_0_c: exact match 1/4 threads
+Example local_balance_27_8_0_a: exact match 1/4 threads
+Example local_balance_27_8_0_c: exact match 1/4 threads
+Example local_balance_29_8_0_a: exact match 1/4 threads
+Example local_balance_29_8_0_c: exact match 1/4 threads
+Example local_balance_30_8_0_a: exact match 1/4 threads
+Example local_balance_30_8_0_c: exact match 1/4 threads
+Example local_balance_31_8_0_a: exact match 1/4 threads
+Example local_balance_31_8_0_c: exact match 1/4 threads
+Example local_balance_35_8_0_a: exact match 1/4 threads
+Example local_balance_35_8_0_c: exact match 1/4 threads
+Example local_balance_38_9_0_a: exact match 1/4 threads
+Example local_balance_38_9_0_c: exact match 1/4 threads
+Example local_balance_39_9_0_a: exact match 1/4 threads
+Example local_balance_39_9_0_c: exact match 1/4 threads
+Example local_balance_40_9_0_a: exact match 1/4 threads
+Example local_balance_40_9_0_c: exact match 1/4 threads
+Example local_balance_42_10_0_a: exact match 1/4 threads
+Example local_balance_42_10_0_c: exact match 1/4 threads
+Example local_balance_43_12_0_a: exact match 1/4 threads
+Example local_balance_43_12_0_c: exact match 1/4 threads
+Example local_balance_44_12_0_a: exact match 1/4 threads
+Example local_balance_44_12_0_c: exact match 1/4 threads
+Example local_balance_45_12_0_a: exact match 1/4 threads
+Example local_balance_45_12_0_c: exact match 1/4 threads
+Example local_balance_53_32_0_a: exact match 1/4 threads
+Example local_balance_53_32_0_c: exact match 1/4 threads
+Example local_balance_7_4_0_a: exact match 1/4 threads
+Example local_balance_7_4_0_c: exact match 1/4 threads
+Missing direction, wrong N and negative D rejected.
+
+MSVC and full production performance not tested.

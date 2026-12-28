@@ -1,0 +1,151 @@
+CELL 29 a: 12860 histogram pairs; neutral=12171; nonneutral sample=689; neighbor permutations=5333398
+D all neutral
+0 71 45
+1 536 475
+2 3524 3437
+3 6956 6829
+4 9603 9439
+5 10952 10760
+6 11770 11538
+7 12110 11842
+8 12323 12020
+9 12439 12093
+10 12518 12134
+11 12569 12150
+12 12633 12168
+13 12680 12170
+14 12698 12171
+15 12725 12171
+16 12743 12171
+17 12766 12171
+18 12785 12171
+19 12796 12171
+20 12808 12171
+21 12820 12171
+22 12831 12171
+23 12841 12171
+24 12846 12171
+25 12851 12171
+26 12853 12171
+27 12858 12171
+28 12860 12171
+29 12860 12171
+30 12860 12171
+31 12860 12171
+32 12860 12171
+33 12860 12171
+34 12860 12171
+35 12860 12171
+36 12860 12171
+37 12860 12171
+38 12860 12171
+39 12860 12171
+40 12860 12171
+41 12860 12171
+42 12860 12171
+Checks (D=0..42 and 100000000): 565840; mismatches=0
+CELL 29 c: 12386 histogram pairs; neutral=12171; nonneutral sample=215; neighbor permutations=65536
+D all neutral
+0 9 9
+1 32 32
+2 200 200
+3 436 435
+4 696 695
+5 921 920
+6 1329 1328
+7 1674 1673
+8 2157 2154
+9 2556 2551
+10 2917 2910
+11 3135 3127
+12 4055 4047
+13 4590 4574
+14 5138 5121
+15 5550 5527
+16 5904 5874
+17 6067 6037
+18 7354 7315
+19 7892 7847
+20 8397 8339
+21 8769 8704
+22 9090 9013
+23 9201 9123
+24 10574 10484
+25 11029 10933
+26 11440 11331
+27 11750 11626
+28 12011 11873
+29 12085 11940
+30 12264 12104
+31 12311 12135
+32 12343 12157
+33 12358 12165
+34 12370 12169
+35 12374 12169
+36 12384 12171
+37 12385 12171
+38 12385 12171
+39 12385 12171
+40 12385 12171
+41 12385 12171
+42 12386 12171
+Checks (D=0..42 and 100000000): 544984; mismatches=0
+
+CLI: all 22 translation units built with GCC C++17 -O2 -pthread.
+CELL 7, N=4, center=a
+CELL 7, N=4, center=c
+CELL 14, N=5, center=a
+CELL 14, N=5, center=c
+CELL 18, N=6, center=a
+CELL 18, N=6, center=c
+CELL 19, N=6, center=a
+CELL 19, N=6, center=c
+CELL 21, N=6, center=a
+CELL 21, N=6, center=c
+CELL 24, N=7, center=a
+CELL 24, N=7, center=c
+CELL 25, N=7, center=a
+CELL 25, N=7, center=c
+CELL 27, N=8, center=a
+CELL 27, N=8, center=c
+CELL 29, N=8, center=a
+CELL 29, N=8, center=c
+CELL 53, N=32, center=a
+CELL 53, N=32, center=c
+CELL 29 a D=0: 45/12171; 1/4 threads exact match
+CELL 29 a D=1: 475/12171; 1/4 threads exact match
+CELL 29 a D=2: 3437/12171; 1/4 threads exact match
+CELL 29 a D=3: 6829/12171; 1/4 threads exact match
+CELL 29 a D=13: 12170/12171; 1/4 threads exact match
+CELL 29 a D=42: 12171/12171; 1/4 threads exact match
+CELL 29 c D=0: 9/12171; 1/4 threads exact match
+CELL 29 c D=1: 32/12171; 1/4 threads exact match
+CELL 29 c D=2: 200/12171; 1/4 threads exact match
+CELL 29 c D=3: 435/12171; 1/4 threads exact match
+CELL 29 c D=13: 4574/12171; 1/4 threads exact match
+CELL 29 c D=42: 12171/12171; 1/4 threads exact match
+Example local_balance_14_5_0_a: exact match 1/4 threads
+Example local_balance_14_5_0_c: exact match 1/4 threads
+Example local_balance_18_6_0_a: exact match 1/4 threads
+Example local_balance_18_6_0_c: exact match 1/4 threads
+Example local_balance_19_6_0_a: exact match 1/4 threads
+Example local_balance_19_6_0_c: exact match 1/4 threads
+Example local_balance_21_6_0_a: exact match 1/4 threads
+Example local_balance_21_6_0_c: exact match 1/4 threads
+Example local_balance_24_7_0_a: exact match 1/4 threads
+Example local_balance_24_7_0_c: exact match 1/4 threads
+Example local_balance_25_7_0_a: exact match 1/4 threads
+Example local_balance_25_7_0_c: exact match 1/4 threads
+Example local_balance_27_8_0_a: exact match 1/4 threads
+Example local_balance_27_8_0_c: exact match 1/4 threads
+Example local_balance_29_8_0_a: exact match 1/4 threads
+Example local_balance_29_8_0_c: exact match 1/4 threads
+Example local_balance_53_32_0_a: exact match 1/4 threads
+Example local_balance_53_32_0_c: exact match 1/4 threads
+Example local_balance_7_4_0_a: exact match 1/4 threads
+Example local_balance_7_4_0_c: exact match 1/4 threads
+Missing direction, wrong N and negative D rejected.
+
+Independent test: GCC C++17 -O3, completed successfully after per-pair lazy cache optimization.
+Earlier full-row variant exceeded CLI time limit; final per-pair implementation passed.
+MSVC and peak memory not measured. Nonneutral pairs sampled.

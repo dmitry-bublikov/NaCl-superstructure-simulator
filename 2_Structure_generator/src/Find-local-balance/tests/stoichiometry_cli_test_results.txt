@@ -1,0 +1,10 @@
+Direct stoichiometry CLI integration — actual test results
+Run date: 2026-12-15
+g++ (Debian 14.2.0-19) 14.2.0
+Full build: 53 translation units; C++17 -O2 -pthread; Linux. PASS.
+No changes to specialized solver sources, HNF_common.cpp, HNF.h, HNF_filter.*, build.rsp.
+PASS: 13 N groups; 25 parents; 100 batch/single/legacy comparisons; 272 CLI calls.
+PASS: input unchanged; output names, both centers, assigned/all/manual, D>0, invalid options and paths.
+PASS 7722 comparisons across 25 parents, both centres, 3 D values, default/all/manual.
+PASS: 44 compositions, both centres, five D values, four exclusion modes; 1760 oracle comparisons; legacy registry and HNF 53 checked.
+MSVC not run in this environment.

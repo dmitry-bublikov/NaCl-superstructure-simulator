@@ -1,0 +1,130 @@
+CELL 25 a: 411840 histograms; neutral=5669; distinct (neighbor histogram, sorted sums)=147688; distinct sorted sums=70942
+D all neutral
+0 14346 11
+1 31613 211
+2 51375 1459
+3 72391 2962
+4 95669 4154
+5 117604 4801
+6 141982 5237
+7 164045 5427
+8 187351 5550
+9 209110 5608
+10 231444 5640
+11 251113 5653
+12 271670 5666
+13 289309 5668
+14 306932 5669
+15 322221 5669
+16 336931 5669
+17 348765 5669
+18 360466 5669
+19 369695 5669
+20 378347 5669
+21 385173 5669
+22 391298 5669
+23 395671 5669
+24 399922 5669
+25 402829 5669
+26 405420 5669
+27 407180 5669
+28 408660 5669
+29 409552 5669
+30 410472 5669
+31 410946 5669
+32 411317 5669
+33 411512 5669
+34 411666 5669
+35 411728 5669
+36 411840 5669
+37 411840 5669
+38 411840 5669
+39 411840 5669
+40 411840 5669
+41 411840 5669
+42 411840 5669
+Checks (D=0..42 and 100000000): 18120960; mismatches=0
+CELL 25 c: 411840 histograms; neutral=5669; distinct (neighbor histogram, sorted sums)=1240; distinct sorted sums=910
+D all neutral
+0 519 4
+1 1023 19
+2 1861 112
+3 2947 232
+4 4409 370
+5 5788 499
+6 8209 690
+7 10259 854
+8 13294 1088
+9 16399 1314
+10 19747 1518
+11 22357 1649
+12 28658 2021
+13 33308 2260
+14 39456 2533
+15 45717 2753
+16 52689 2946
+17 58231 3041
+18 71653 3511
+19 81611 3748
+20 94594 3988
+21 107538 4173
+22 121928 4333
+23 133097 4399
+24 160053 4870
+25 179549 5062
+26 204685 5251
+27 229348 5392
+28 256748 5515
+29 277565 5553
+30 307028 5628
+31 326621 5647
+32 347020 5661
+33 361264 5666
+34 375580 5668
+35 383909 5668
+36 395071 5669
+37 400323 5669
+38 404516 5669
+39 407189 5669
+40 409306 5669
+41 410100 5669
+42 411840 5669
+Checks (D=0..42 and 100000000): 18120960; mismatches=0
+
+Build: g++ (Debian 14.2.0-19) 14.2.0
+C++17 -O3 -pthread, Linux: PASS (18 .cpp files)
+Oracle wall/user/sys (seconds):
+real 8.77
+user 8.57
+sys 0.19
+
+CLI integration:
+CELL 25 a D=0: 11/5669; 1/4 threads exact match
+CELL 25 a D=1: 211/5669; 1/4 threads exact match
+CELL 25 a D=2: 1459/5669; 1/4 threads exact match
+CELL 25 a D=3: 2962/5669; 1/4 threads exact match
+CELL 25 a D=13: 5668/5669; 1/4 threads exact match
+CELL 25 a D=42: 5669/5669; 1/4 threads exact match
+CELL 25 c D=0: 4/5669; 1/4 threads exact match
+CELL 25 c D=1: 19/5669; 1/4 threads exact match
+CELL 25 c D=2: 112/5669; 1/4 threads exact match
+CELL 25 c D=3: 232/5669; 1/4 threads exact match
+CELL 25 c D=13: 2260/5669; 1/4 threads exact match
+CELL 25 c D=42: 5669/5669; 1/4 threads exact match
+Example local_balance_14_5_0_a: exact match 1/4 threads
+Example local_balance_14_5_0_c: exact match 1/4 threads
+Example local_balance_18_6_0_a: exact match 1/4 threads
+Example local_balance_18_6_0_c: exact match 1/4 threads
+Example local_balance_19_6_0_a: exact match 1/4 threads
+Example local_balance_19_6_0_c: exact match 1/4 threads
+Example local_balance_21_6_0_a: exact match 1/4 threads
+Example local_balance_21_6_0_c: exact match 1/4 threads
+Example local_balance_24_7_0_a: exact match 1/4 threads
+Example local_balance_24_7_0_c: exact match 1/4 threads
+Example local_balance_25_7_0_a: exact match 1/4 threads
+Example local_balance_25_7_0_c: exact match 1/4 threads
+Example local_balance_53_32_0_a: exact match 1/4 threads
+Example local_balance_53_32_0_c: exact match 1/4 threads
+Example local_balance_7_4_0_a: exact match 1/4 threads
+Example local_balance_7_4_0_c: exact match 1/4 threads
+Missing direction, wrong N and negative D rejected.

@@ -1,0 +1,58 @@
+HNF 53 optimization — actual test protocol
+Compiler: GCC 14.2.0, -O3 -std=c++17 -pthread, Linux
+All 52 translation units clean rebuilt; other 48 HNF modules/common files/build.rsp/examples byte-identical; baseline copies exact.
+
+=== Exact strict a catalogue generation (two complete orderings) ===
+Verified 1536 graph automorphisms, 65536 binary and 177147 ternary kernel vectors
+ternary-first: first orbits=423 residual orbits=2825927 feasible representative lift subsets=117256518 unique pairs=223701 seconds=12.0317
+parity-first: first orbits=161 residual orbits=2825927 feasible representative lift subsets=117256518 unique pairs=223701 seconds=10.7024
+Both complete enumerations agree exactly.
+Wrote 223701 sorted 60-bit keys.
+elapsed=22.94 maxrss_kib=36480
+
+Header SHA-256:
+9598bdbfd9a42ef690f5e5cfc9fb279ae61b7d8319306a8038bccdde63a59dec  HNF/HNF_53_a_strict_catalog.h
+
+=== Independent c oracle, full histogram domain and old/new solver tests ===
+Independent parity trie: 177147 ternary patterns, 48127 compatible, 271346 assignments, 110 pairs
+Trie seconds=1.67778
+Complete 0..3 neutral pairs=693977 per direction, extra affine checks=55261, seconds=0.090953
+Baseline c 310: old=0.434817 s new average of 1000 repetitions=4.78899e-06 s
+Baseline a 310 narrow-range: old=0.456895 s new average of 1000 repetitions=9.40008e-06 s
+Direct permutation cases=136
+Direct D checks=5984, neutral=44 nonneutral=92, strict high-charge witnesses=14, seconds=0.0548482
+Baseline sparse a: 408 cases old=0.0272339 s new=0.00832507 s
+Baseline sparse c: 408 cases old=0.0241539 s new=0.00675219 s
+Full strict neutral histogram domain: 177477160 pairs per direction, a=223701, c=110, 4 threads, seconds=13.3724
+PASS: no mismatches
+elapsed=16.40 maxrss_kib=42404
+
+=== Clean full build ===
+Compiled 52 translation units
+
+=== CLI integration ===
+CF32 catalog audit: 25 cells, 50 registered directions, all descriptor HNFs and build sources match.
+HNF 53 graph relabeling and complementary-pair translation verified.
+CELL 53 a D=0: 223701/233807 exact strict rows, 1/4 threads, zero Hall searches.
+CELL 53 c D=0: 110/233807 exact strict rows, 1/4 threads, zero Hall searches.
+CELL 53 a D=0: 13/57 sparse oracle rows, 1/4 threads.
+CELL 53 a D=1: 17/57 sparse oracle rows, 1/4 threads.
+CELL 53 a D=2: 25/57 sparse oracle rows, 1/4 threads.
+CELL 53 a D=3: 27/57 sparse oracle rows, 1/4 threads.
+CELL 53 a D=6: 38/57 sparse oracle rows, 1/4 threads.
+CELL 53 a D=13: 49/57 sparse oracle rows, 1/4 threads.
+CELL 53 a D=42: 57/57 sparse oracle rows, 1/4 threads.
+CELL 53 a D=100000000: 57/57 sparse oracle rows, 1/4 threads.
+CELL 53 c D=0: 9/63 sparse oracle rows, 1/4 threads.
+CELL 53 c D=1: 14/63 sparse oracle rows, 1/4 threads.
+CELL 53 c D=2: 21/63 sparse oracle rows, 1/4 threads.
+CELL 53 c D=3: 25/63 sparse oracle rows, 1/4 threads.
+CELL 53 c D=6: 37/63 sparse oracle rows, 1/4 threads.
+CELL 53 c D=13: 42/63 sparse oracle rows, 1/4 threads.
+CELL 53 c D=42: 63/63 sparse oracle rows, 1/4 threads.
+CELL 53 c D=100000000: 63/63 sparse oracle rows, 1/4 threads.
+All 50 unchanged project examples: exact output multisets, 1/4 threads.
+Invalid job arguments rejected. PASS.
+elapsed=12.46 maxrss_kib=323404
+
+Timings: solver-only microbenchmarks, old one pass, new average repeated passes (warm lookup); sparse benchmark includes D=0 and D>0. Not a complete real-data performance test. Peak RSS above refers to respective test processes, not a production workload. MSVC not run. D>0 and nonneutral cases sampled; no guarantee of fast runtime for all cases.

@@ -1,0 +1,135 @@
+GCC 14.2.0, Linux, C++17
+Independent test: full neutral histograms + deterministic nonneutral sample.
+CELL 31 a: 12860 histogram pairs; neutral=12171; nonneutral sample=689; neighbor permutations=5333398
+D all neutral
+0 65 54
+1 494 464
+2 2142 2090
+3 4908 4829
+4 7348 7232
+5 9232 9088
+6 10618 10436
+7 11394 11182
+8 11889 11640
+9 12171 11892
+10 12356 12033
+11 12472 12106
+12 12558 12148
+13 12608 12163
+14 12655 12168
+15 12680 12171
+16 12715 12171
+17 12743 12171
+18 12767 12171
+19 12783 12171
+20 12799 12171
+21 12810 12171
+22 12815 12171
+23 12835 12171
+24 12839 12171
+25 12845 12171
+26 12851 12171
+27 12857 12171
+28 12859 12171
+29 12859 12171
+30 12860 12171
+31 12860 12171
+32 12860 12171
+33 12860 12171
+34 12860 12171
+35 12860 12171
+36 12860 12171
+37 12860 12171
+38 12860 12171
+39 12860 12171
+40 12860 12171
+41 12860 12171
+42 12860 12171
+Checks (D=0..42 and 100000000): 565840; mismatches=0
+CELL 31 c: 12386 histogram pairs; neutral=12171; nonneutral sample=215; neighbor permutations=65536
+D all neutral
+0 9 9
+1 31 31
+2 110 110
+3 256 255
+4 407 406
+5 606 605
+6 904 903
+7 1179 1178
+8 1544 1542
+9 1954 1952
+10 2357 2353
+11 2706 2700
+12 3357 3350
+13 3835 3826
+14 4381 4368
+15 4860 4844
+16 5308 5287
+17 5681 5657
+18 6596 6562
+19 7131 7092
+20 7690 7644
+21 8146 8096
+22 8569 8508
+23 8893 8828
+24 9893 9811
+25 10386 10296
+26 10866 10774
+27 11242 11143
+28 11594 11477
+29 11859 11733
+30 12106 11959
+31 12211 12049
+32 12274 12109
+33 12318 12141
+34 12351 12159
+35 12366 12169
+36 12377 12171
+37 12381 12171
+38 12383 12171
+39 12385 12171
+40 12385 12171
+41 12385 12171
+42 12386 12171
+Checks (D=0..42 and 100000000): 544984; mismatches=0
+
+Full CLI build: 26 C++ source files, exit 0. Registry: 24 solvers.
+CELL 31 a D=0: 54/12171; 1/4 threads exact match
+CELL 31 a D=1: 464/12171; 1/4 threads exact match
+CELL 31 a D=2: 2090/12171; 1/4 threads exact match
+CELL 31 a D=3: 4829/12171; 1/4 threads exact match
+CELL 31 a D=13: 12163/12171; 1/4 threads exact match
+CELL 31 a D=42: 12171/12171; 1/4 threads exact match
+CELL 31 c D=0: 9/12171; 1/4 threads exact match
+CELL 31 c D=1: 31/12171; 1/4 threads exact match
+CELL 31 c D=2: 110/12171; 1/4 threads exact match
+CELL 31 c D=3: 255/12171; 1/4 threads exact match
+CELL 31 c D=13: 3826/12171; 1/4 threads exact match
+CELL 31 c D=42: 12171/12171; 1/4 threads exact match
+Example local_balance_14_5_0_a: exact match 1/4 threads
+Example local_balance_14_5_0_c: exact match 1/4 threads
+Example local_balance_18_6_0_a: exact match 1/4 threads
+Example local_balance_18_6_0_c: exact match 1/4 threads
+Example local_balance_19_6_0_a: exact match 1/4 threads
+Example local_balance_19_6_0_c: exact match 1/4 threads
+Example local_balance_21_6_0_a: exact match 1/4 threads
+Example local_balance_21_6_0_c: exact match 1/4 threads
+Example local_balance_24_7_0_a: exact match 1/4 threads
+Example local_balance_24_7_0_c: exact match 1/4 threads
+Example local_balance_25_7_0_a: exact match 1/4 threads
+Example local_balance_25_7_0_c: exact match 1/4 threads
+Example local_balance_27_8_0_a: exact match 1/4 threads
+Example local_balance_27_8_0_c: exact match 1/4 threads
+Example local_balance_29_8_0_a: exact match 1/4 threads
+Example local_balance_29_8_0_c: exact match 1/4 threads
+Example local_balance_30_8_0_a: exact match 1/4 threads
+Example local_balance_30_8_0_c: exact match 1/4 threads
+Example local_balance_31_8_0_a: exact match 1/4 threads
+Example local_balance_31_8_0_c: exact match 1/4 threads
+Example local_balance_53_32_0_a: exact match 1/4 threads
+Example local_balance_53_32_0_c: exact match 1/4 threads
+Example local_balance_7_4_0_a: exact match 1/4 threads
+Example local_balance_7_4_0_c: exact match 1/4 threads
+Missing direction, wrong N and negative D rejected.
+
+MSVC and full user dataset performance not tested. Nonneutral pairs sampled.

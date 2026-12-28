@@ -1,0 +1,6 @@
+for local_balance_11_32_32_53_0_a_assigned.txt
+find-local-balance.exe stoichiometry_11_32_32.txt  --cell 53 --delta 0 --center a --hnf-mode assigned
+for local_balance_21_32_32_53_0_a_assigned.txt
+find-local-balance.exe stoichiometry_21_32_32.txt  --cell 53 --delta 0 --center a --hnf-mode assigned
+for local_balance_31_32_32_53_0_a_assigned.txt
+find-local-balance.exe stoichiometry_31_32_32.txt  --cell 53 --delta 0 --center a --hnf-mode assigned

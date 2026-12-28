@@ -1,0 +1,108 @@
+Compiler: g++ (Debian 14.2.0-19) 14.2.0
+Build: C++17 -O3 -pthread -Wall -Wextra -Werror
+PASS parent 7
+PASS parent 14
+PASS parent 18
+PASS parent 19
+PASS parent 21
+PASS parent 24
+PASS parent 25
+PASS parent 27
+PASS parent 29
+PASS parent 30
+PASS parent 31
+PASS parent 35
+PASS parent 38
+PASS parent 39
+PASS parent 40
+PASS parent 42
+PASS parent 43
+PASS parent 44
+PASS parent 45
+PASS parent 46
+PASS parent 47
+PASS parent 48
+PASS parent 49
+PASS parent 52
+PASS parent 53
+PASS 1524 independent/assigned CLI comparisons, 93764 raw configurations checked
+PASS known HNF 43: 20/18
+PASS known HNF 43: 6/6
+PASS known HNF 53: 140/140
+PASS known HNF 53: 2112/2112
+PASS known HNF 53: 11520/11520
+PASS selection, BOM, batch, manual filter, invalid inputs, overwrite guard and thread equivalence
+PASS identical legacy configuration sets: 140
+PASS identical legacy configuration sets: 2112
+
+=== Per-composition output update ===
+Build: g++ -std=c++17 -O3 -Wall -Wextra -Werror -pthread (Linux)
+Mathematical modules unchanged. Re-run (without --old):
+PASS parent 7
+PASS parent 14
+PASS parent 18
+PASS parent 19
+PASS parent 21
+PASS parent 24
+PASS parent 25
+PASS parent 27
+PASS parent 29
+PASS parent 30
+PASS parent 31
+PASS parent 35
+PASS parent 38
+PASS parent 39
+PASS parent 40
+PASS parent 42
+PASS parent 43
+PASS parent 44
+PASS parent 45
+PASS parent 46
+PASS parent 47
+PASS parent 48
+PASS parent 49
+PASS parent 52
+PASS parent 53
+PASS 1524 independent/assigned CLI comparisons, 93764 raw configurations checked
+PASS known HNF 43: 20/18
+PASS known HNF 43: 6/6
+PASS known HNF 53: 140/140
+PASS known HNF 53: 2112/2112
+PASS known HNF 53: 11520/11520
+PASS per-composition files, default batch, duplicate rows, BOM, selection, count-only, manual filter, invalid inputs, overwrite preflight and thread equivalence
+
+=== Headerless numeric output update ===
+Build: g++ -std=c++17 -O3 -Wall -Wextra -Werror -pthread (Linux)
+Math modules unchanged. Independent Cartesian stabilizer classification, exact row grammar, filename decoding, equal-charge IDs and empty file tested.
+PASS parent 7
+PASS parent 14
+PASS parent 18
+PASS parent 19
+PASS parent 21
+PASS parent 24
+PASS parent 25
+PASS parent 27
+PASS parent 29
+PASS parent 30
+PASS parent 31
+PASS parent 35
+PASS parent 38
+PASS parent 39
+PASS parent 40
+PASS parent 42
+PASS parent 43
+PASS parent 44
+PASS parent 45
+PASS parent 46
+PASS parent 47
+PASS parent 48
+PASS parent 49
+PASS parent 52
+PASS parent 53
+PASS 1524 independent/assigned CLI comparisons, 93764 raw configurations checked
+PASS known HNF 43: 20/18
+PASS known HNF 43: 6/6
+PASS known HNF 53: 140/140
+PASS known HNF 53: 2112/2112
+PASS known HNF 53: 11520/11520
+PASS per-composition files, default batch, duplicate rows, BOM, selection, count-only, manual filter, invalid inputs, overwrite preflight and thread equivalence

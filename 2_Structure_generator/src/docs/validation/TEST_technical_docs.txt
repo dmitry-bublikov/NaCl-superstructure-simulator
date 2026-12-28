@@ -1,0 +1,69 @@
+CF32 technical documentation audit / Аудит технической документации CF32
+2026-12-22
+
+BASE / ОСНОВА
+The previously packaged Find-local-balance-v2.zip was compared with the current
+Library src.zip and both root README files. All 304 files in the source ZIP and
+both READMEs were byte-identical before this documentation revision.
+Сверена прежняя упаковка с актуальными src.zip и обоими README в хранилище:
+304 файла исходного архива и оба README до редакции побайтно совпали.
+
+REGISTRY AND GEOMETRY / РЕЕСТР И ГЕОМЕТРИЯ
+A temporary C++17 program linked directly to the unchanged HNF_filter.cpp
+queried parents(), class_info(), covered_classes(), assigned_classes() and
+excluded_classes() for every parent. The 25 parent sheets were generated using
+these exact lists. All 53 geometric classes are assigned exactly once.
+Временная программа C++17 обратилась к неизменённому HNF_filter.cpp.
+Все списки в 25 карточках получены из актуального реестра; 53 геометрических
+класса закреплены ровно по одному разу.
+
+For every parent, the canonical quotient representatives and the six offsets
+in HNF_geometry.cpp were used to independently construct the integer N x N
+incidence matrix in Python. Its row and column sums are six for all 25 parents.
+Exact Smith normal forms were computed with SymPy over ZZ; finite-field ranks
+were independently checked by direct Gaussian elimination modulo 2 and 3.
+Each card reports the canonical first row/column as repeated neighbour indices,
+not the internal cyclic index convention of the specialist. In particular,
+HNF 53 has ranks 22,16,21 over Q,GF(2),GF(3), respectively, and nullity 10 over Q.
+Для каждого родителя независимо построена матрица по каноническим позициям
+и шести смещениям HNF_geometry.cpp. Суммы строк/столбцов равны шести;
+точная форма Смита рассчитана SymPy над ZZ, модульные ранги дополнительно
+проверены исключением Гаусса по модулям 2 и 3. Карточки содержат канонические
+индексы, а не внутреннюю нумерацию специализированного решателя.
+
+FRESH TESTS / НОВЫЕ ПРОВЕРКИ
+Executed from src/ (Linux, GCC, C++17, with assertions enabled):
+  g++ -O2 -std=c++17 -I. Find-local-balance/tests/test_HNF_filter.cpp HNF_filter.cpp -o /tmp/test_hnf_documentation
+  /tmp/test_hnf_documentation
+Output:
+PASS: 25 parents; 53 assigned periods; diagnostic 54/55 rejected in all modes; 162 translation subgroups tested.
+HNF 43: 924 assignments, 20 balanced, 18 retained; HNF 2: 2, HNF 20: 18.
+
+Executed from src/:
+  python tests/test_extra_hnf_geometry.py
+Output:
+PASS HNF 54: N=16, lattice contains HNF 53 with index 2; no basis in CF32 envelope.
+PASS HNF 55: N=8, lattice contains HNF 49 with index 2; no basis in CF32 envelope.
+PASS: minimum maximum Cartesian span: HNF 54 = 3a0; HNF 55 = 2.5a0.
+
+SCOPE / ОГРАНИЧЕНИЯ
+The current revision changes documentation only. The previous performance,
+specialist and integrated-test results are preserved and identified as previous
+measurements; the full numerical regression suite and Windows executables were
+not rerun for this revision. It is not a new proof of geometric completeness
+for CF108 or physical stability. The original specialist derivations remain
+in history/ (Russian); the new bilingual parent sheets are current references.
+Редакция касается только документации. Прежние протоколы сохранены;
+полный численный регрессионный набор и Windows-приложения повторно не запускались.
+Не заявляется новое доказательство полноты CF108 или физической устойчивости.
+Подробные первоначальные выводы сохранены в history/ на русском языке;
+новые двуязычные карточки являются актуальным справочником.
+
+PACKAGING / УПАКОВКА
+Original files: 313; changed Markdown files: 3; added documentation files: 32.
+No file removed. All other original files, including executables, C++ sources,
+headers, response files, examples, tests and original reports, are byte-identical.
+Relative file links in the new/edited Markdown documents: 399 checked, 0 missing.
+Only Markdown documentation and this audit report added/edited.
+Все остальные исходные файлы побайтно неизменны, удалений нет.
+Относительные ссылки новых/изменённых Markdown проверены, отсутствующих нет.

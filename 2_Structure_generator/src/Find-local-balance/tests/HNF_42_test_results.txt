@@ -1,0 +1,155 @@
+HNF 42 test protocol
+GCC 14.2.0 C++17 / Linux
+Full build (36 .cpp): PASS
+Geometry and inverse checks: PASS
+
+Neutral histogram pairs: 46813
+Strict mode a: 25 / 46813 accepted, mismatches=0
+Strict mode c: 5 / 46813 accepted, mismatches=0
+Arbitrary D sample: 309 pairs; neutral=186, nonneutral=123
+Sample mode a: 13596 checks, mismatches=0
+D / sample accepted
+0 28
+1 40
+2 88
+3 129
+4 167
+5 195
+6 212
+7 225
+8 237
+9 250
+10 254
+11 261
+12 268
+13 271
+14 276
+15 279
+16 287
+17 291
+18 294
+19 298
+20 300
+21 301
+22 303
+23 304
+24 308
+25 308
+26 308
+27 308
+28 308
+29 309
+30 309
+31 309
+32 309
+33 309
+34 309
+35 309
+36 309
+37 309
+38 309
+39 309
+40 309
+41 309
+42 309
+Sample mode c: 13596 checks, mismatches=0
+D / sample accepted
+0 6
+1 7
+2 7
+3 7
+4 10
+5 13
+6 20
+7 26
+8 35
+9 41
+10 44
+11 49
+12 57
+13 62
+14 71
+15 81
+16 83
+17 86
+18 105
+19 119
+20 138
+21 145
+22 154
+23 160
+24 188
+25 204
+26 219
+27 236
+28 246
+29 253
+30 263
+31 271
+32 284
+33 289
+34 291
+35 296
+36 302
+37 304
+38 306
+39 308
+40 309
+41 309
+42 309
+Total comparisons: 120818; mismatches=0
+
+CLI:
+CELL 42 a D=0: 25/46813, exact oracle set, 1/4 threads
+CELL 42 a D=0: 28/309 sample, exact oracle set, 1/4 threads
+CELL 42 a D=1: 40/309 sample, exact oracle set, 1/4 threads
+CELL 42 a D=2: 88/309 sample, exact oracle set, 1/4 threads
+CELL 42 a D=3: 129/309 sample, exact oracle set, 1/4 threads
+CELL 42 a D=13: 271/309 sample, exact oracle set, 1/4 threads
+CELL 42 a D=42: 309/309 sample, exact oracle set, 1/4 threads
+CELL 42 a D=100000000: 309/309 sample, exact oracle set, 1/4 threads
+CELL 42 c D=0: 5/46813, exact oracle set, 1/4 threads
+CELL 42 c D=0: 6/309 sample, exact oracle set, 1/4 threads
+CELL 42 c D=1: 7/309 sample, exact oracle set, 1/4 threads
+CELL 42 c D=2: 7/309 sample, exact oracle set, 1/4 threads
+CELL 42 c D=3: 7/309 sample, exact oracle set, 1/4 threads
+CELL 42 c D=13: 62/309 sample, exact oracle set, 1/4 threads
+CELL 42 c D=42: 309/309 sample, exact oracle set, 1/4 threads
+CELL 42 c D=100000000: 309/309 sample, exact oracle set, 1/4 threads
+Example local_balance_14_5_0_a: exact match 1/4 threads
+Example local_balance_14_5_0_c: exact match 1/4 threads
+Example local_balance_18_6_0_a: exact match 1/4 threads
+Example local_balance_18_6_0_c: exact match 1/4 threads
+Example local_balance_19_6_0_a: exact match 1/4 threads
+Example local_balance_19_6_0_c: exact match 1/4 threads
+Example local_balance_21_6_0_a: exact match 1/4 threads
+Example local_balance_21_6_0_c: exact match 1/4 threads
+Example local_balance_24_7_0_a: exact match 1/4 threads
+Example local_balance_24_7_0_c: exact match 1/4 threads
+Example local_balance_25_7_0_a: exact match 1/4 threads
+Example local_balance_25_7_0_c: exact match 1/4 threads
+Example local_balance_27_8_0_a: exact match 1/4 threads
+Example local_balance_27_8_0_c: exact match 1/4 threads
+Example local_balance_29_8_0_a: exact match 1/4 threads
+Example local_balance_29_8_0_c: exact match 1/4 threads
+Example local_balance_30_8_0_a: exact match 1/4 threads
+Example local_balance_30_8_0_c: exact match 1/4 threads
+Example local_balance_31_8_0_a: exact match 1/4 threads
+Example local_balance_31_8_0_c: exact match 1/4 threads
+Example local_balance_35_8_0_a: exact match 1/4 threads
+Example local_balance_35_8_0_c: exact match 1/4 threads
+Example local_balance_38_9_0_a: exact match 1/4 threads
+Example local_balance_38_9_0_c: exact match 1/4 threads
+Example local_balance_39_9_0_a: exact match 1/4 threads
+Example local_balance_39_9_0_c: exact match 1/4 threads
+Example local_balance_40_9_0_a: exact match 1/4 threads
+Example local_balance_40_9_0_c: exact match 1/4 threads
+Example local_balance_42_10_0_a: exact match 1/4 threads
+Example local_balance_42_10_0_c: exact match 1/4 threads
+Example local_balance_53_32_0_a: exact match 1/4 threads
+Example local_balance_53_32_0_c: exact match 1/4 threads
+Example local_balance_7_4_0_a: exact match 1/4 threads
+Example local_balance_7_4_0_c: exact match 1/4 threads
+Missing direction, wrong N and negative D rejected.
+
+Limitations: MSVC, all nonneutral pairs, all neutral pairs for D>0, peak memory and production workload not tested.

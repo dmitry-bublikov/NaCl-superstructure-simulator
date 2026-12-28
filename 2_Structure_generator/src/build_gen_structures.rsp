@@ -1,0 +1,13 @@
+/I.
+/IGen-structures
+/O2
+/Oi
+/Ot
+/EHsc
+/std:c++17
+/Fe:gen-structures.exe
+Gen-structures\main.cpp
+Gen-structures\Structure_generator.cpp
+Gen-structures\HNF_geometry.cpp
+HNF_filter.cpp
+Gen-structures\Stoichiometry.cpp

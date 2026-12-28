@@ -1,0 +1,13 @@
+for 11_32_32_53_0_a_assigned__A32+2__X32-2.txt
+gen-structures.exe local_balance_11_32_32_53_0_a_assigned.txt
+
+for 21_32_32_53_0_a_assigned__A16+1_B16+3__X32-2.txt
+gen-structures.exe local_balance_21_32_32_53_0_a_assigned.txt
+
+for
+31_32_32_53_0_a_assigned__A4+1_B24+2_C4+3__X32-2.txt
+31_32_32_53_0_a_assigned__A6+1_B20+2_C6+3__X32-2.txt
+31_32_32_53_0_a_assigned__A8+1_B16+2_C8+3__X32-2.txt
+31_32_32_53_0_a_assigned__A10+1_B12+2_C10+3__X32-2.txt
+31_32_32_53_0_a_assigned__A12+1_B8+2_C12+3__X32-2.txt
+gen-structures.exe local_balance_31_32_32_53_0_a_assigned.txt

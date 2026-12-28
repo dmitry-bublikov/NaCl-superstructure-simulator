@@ -1,0 +1,119 @@
+CELL 21 a: 144144 histograms; neutral=2447; distinct (neighbor histogram, sorted sums)=22937; distinct sorted sums=10795
+D all neutral
+0 6020 17
+1 12111 129
+2 19955 598
+3 27028 1247
+4 35751 1824
+5 42344 2054
+6 51525 2301
+7 58536 2358
+8 66728 2412
+9 73318 2424
+10 81505 2436
+11 87304 2438
+12 94923 2446
+13 100579 2447
+14 106879 2447
+15 111562 2447
+16 117122 2447
+17 120687 2447
+18 125281 2447
+19 128329 2447
+20 131631 2447
+21 133772 2447
+22 136180 2447
+23 137539 2447
+24 139398 2447
+25 140401 2447
+26 141491 2447
+27 142050 2447
+28 142714 2447
+29 143001 2447
+30 143513 2447
+31 143691 2447
+32 143882 2447
+33 143942 2447
+34 144037 2447
+35 144060 2447
+36 144144 2447
+37 144144 2447
+38 144144 2447
+39 144144 2447
+40 144144 2447
+41 144144 2447
+42 144144 2447
+Checks (D=0..42 and 100000000): 6342336; mismatches=0
+CELL 21 c: 144144 histograms; neutral=2447; distinct (neighbor histogram, sorted sums)=429; distinct sorted sums=323
+D all neutral
+0 332 6
+1 627 22
+2 1119 81
+3 1674 163
+4 2436 245
+5 2968 301
+6 4410 438
+7 5359 518
+8 6906 657
+9 7938 729
+10 9475 830
+11 10367 869
+12 13701 1088
+13 15569 1190
+14 18376 1321
+15 20260 1363
+16 23166 1447
+17 24862 1469
+18 31286 1707
+19 34880 1797
+20 40386 1898
+21 43817 1924
+22 49377 1984
+23 52436 1996
+24 64279 2208
+25 70665 2279
+26 80610 2351
+27 86437 2363
+28 96286 2404
+29 101442 2411
+30 112457 2438
+31 117120 2442
+32 124547 2446
+33 127690 2446
+34 132724 2447
+35 134381 2447
+36 138989 2447
+37 140198 2447
+38 142016 2447
+39 142294 2447
+40 143213 2447
+41 143328 2447
+42 144144 2447
+Checks (D=0..42 and 100000000): 6342336; mismatches=0
+CELL 21 a D=0: 17/2447; 1/4 threads exact match
+CELL 21 a D=1: 129/2447; 1/4 threads exact match
+CELL 21 a D=2: 598/2447; 1/4 threads exact match
+CELL 21 a D=3: 1247/2447; 1/4 threads exact match
+CELL 21 a D=13: 2447/2447; 1/4 threads exact match
+CELL 21 a D=34: 2447/2447; 1/4 threads exact match
+CELL 21 c D=0: 6/2447; 1/4 threads exact match
+CELL 21 c D=1: 22/2447; 1/4 threads exact match
+CELL 21 c D=2: 81/2447; 1/4 threads exact match
+CELL 21 c D=3: 163/2447; 1/4 threads exact match
+CELL 21 c D=13: 1190/2447; 1/4 threads exact match
+CELL 21 c D=34: 2447/2447; 1/4 threads exact match
+Example local_balance_14_5_0_a: exact match 1/4 threads
+Example local_balance_14_5_0_c: exact match 1/4 threads
+Example local_balance_18_6_0_a: exact match 1/4 threads
+Example local_balance_18_6_0_c: exact match 1/4 threads
+Example local_balance_19_6_0_a: exact match 1/4 threads
+Example local_balance_19_6_0_c: exact match 1/4 threads
+Example local_balance_21_6_0_a: exact match 1/4 threads
+Example local_balance_21_6_0_c: exact match 1/4 threads
+Example local_balance_53_32_0_a: exact match 1/4 threads
+Example local_balance_53_32_0_c: exact match 1/4 threads
+Example local_balance_7_4_0_a: exact match 1/4 threads
+Example local_balance_7_4_0_c: exact match 1/4 threads
+Missing direction, wrong N and negative D rejected.
+
+Build: GCC C++17, -O3 -pthread, all 14 .cpp listed in build.rsp; success. MSVC not tested.

@@ -1,0 +1,22 @@
+D=0: 141 test records, 72 accepted; exact match (1/4 threads)
+D=1: 141 test records, 110 accepted; exact match (1/4 threads)
+D=2: 141 test records, 119 accepted; exact match (1/4 threads)
+D=3: 141 test records, 133 accepted; exact match (1/4 threads)
+Uniform D=0: 481 neutral 1-3 class compositions, 39 accepted; exact match
+Invalid CELL/N/D/thread arguments rejected. All regression tests passed.
+D=0: 141 test records, 71 accepted; exact match (1/4 threads)
+D=1: 141 test records, 105 accepted; exact match (1/4 threads)
+D=2: 141 test records, 119 accepted; exact match (1/4 threads)
+D=3: 141 test records, 131 accepted; exact match (1/4 threads)
+Uniform D=0: 65 neutral 1-3 class compositions, 3 accepted; exact match
+Invalid CELL/N/D/thread arguments rejected. All regression tests passed.
+Independent Cartesian neighbor lists: [[3, 0, 3, 0, 0, 3], [0, 1, 0, 1, 1, 0], [1, 2, 1, 2, 2, 1], [2, 3, 2, 3, 3, 2]]
+CELL 7 a: D=0: 935 accepted, 28 neutral
+CELL 7 a: 1,048,576 assignments, 11,550 histograms, 207,900 line checks, max D=36, exact match
+CELL 7 c: D=0: 152 accepted, 12 neutral
+CELL 7 c: 1,048,576 assignments, 11,550 histograms, 231,000 line checks, max D=42, exact match
+Independent Cartesian neighbor lists: [[0, 0, 4, 1, 1, 4], [1, 1, 0, 2, 2, 0], [2, 2, 1, 3, 3, 1], [3, 3, 2, 4, 4, 2], [4, 4, 3, 0, 0, 3]]
+CELL 14 a: D=0: 2342 accepted, 21 neutral
+CELL 14 a: 33,554,432 assignments, 44,352 histograms, 1,064,448 line checks, max D=36, exact match
+CELL 14 c: D=0: 237 accepted, 10 neutral
+CELL 14 c: 33,554,432 assignments, 44,352 histograms, 1,197,504 line checks, max D=42, exact match

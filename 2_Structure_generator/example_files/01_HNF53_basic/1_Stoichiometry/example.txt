@@ -1,0 +1,76 @@
+1. for stoichiometry_11_32_32.txt
+stoichiometry_11.exe
+Enter your choice (1 - CF32 or 2 - CF108): 1
+Selected: CF32 (32 sites)
+Available N for CF32: 4 5 6 7 8 9 10 12 13 14 16 20 32
+Enter number of sites N for the selected parent cell: 32
+Selected parent cell: CF32, N = 32
+Enter your choice (1 - Generate all cations or 2 - Selected cations): 2
+Selected cations
+
+=== CATIONS selection ===
+Available charges: 0 1 2 3 4 5 6 7
+Enter charges to include (0-7, separated by space, end with -1):
+2 -1
+Selected CATIONS charges: 2
+Enter your choice (1 - Generate all anions or 2 - Selected anions): 2
+Selected anions
+
+=== ANIONS selection ===
+Available charges: 0 1 2 3
+Enter charges to include (0-3, separated by space, end with -1):
+2 -1
+Selected ANIONS charges: 2
+Enter your choice (1 - Do not save to file, or 2 - Save to file): 2
+
+
+2. for stoichiometry_21_32_32.txt
+stoichiometry_21.exe
+Enter your choice (1 - CF32 or 2 - CF108): 1
+Selected: CF32 (32 sites)
+Available N for CF32: 4 5 6 7 8 9 10 12 13 14 16 20 32
+Enter number of sites N for the selected parent cell: 32
+Selected parent cell: CF32, N = 32
+Enter your choice (1 - Generate all cations or 2 - Selected cations): 2
+Selected cations
+
+=== CATIONS selection ===
+Available charges: 0 1 2 3 4 5 6 7
+Enter charges to include (0-7, separated by space, end with -1):
+1 3 -1
+Selected CATIONS charges: 1 3
+Enter your choice (1 - Generate all anions or 2 - Selected anions): 2
+Selected anions
+
+=== ANIONS selection ===
+Available charges: 0 1 2 3
+Enter charges to include (0-3, separated by space, end with -1):
+2 -1
+Selected ANIONS charges: 2
+Enter your choice (1 - Do not save to file, or 2 - Save to file): 2
+
+
+3. for stoichiometry_31_32_32.txt
+stoichiometry_31.exe
+Enter your choice (1 - CF32 or 2 - CF108): 1
+Selected: CF32 (32 sites)
+Available N for CF32: 4 5 6 7 8 9 10 12 13 14 16 20 32
+Enter number of sites N for the selected parent cell: 32
+Selected parent cell: CF32, N = 32
+Enter your choice (1 - Generate all cations or 2 - Selected cations): 2
+Selected cations
+
+=== CATIONS selection ===
+Available charges: 0 1 2 3 4 5 6 7
+Enter charges to include (0-7, separated by space, end with -1):
+1 2 3 -1
+Selected CATIONS charges: 1 2 3
+Enter your choice (1 - Generate all anions or 2 - Selected anions): 2
+Selected anions
+
+=== ANIONS selection ===
+Available charges: 0 1 2 3
+Enter charges to include (0-3, separated by space, end with -1):
+2 -1
+Selected ANIONS charges: 2
+Enter your choice (1 - Do not save to file, or 2 - Save to file): 2

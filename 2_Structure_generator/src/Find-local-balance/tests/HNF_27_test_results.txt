@@ -1,0 +1,123 @@
+CELL 27 a: 12860 histogram pairs; neutral=12171; nonneutral sample=689; neighbor permutations=5333398
+D all neutral
+0 52 19
+1 464 391
+2 3986 3885
+3 7546 7412
+4 10242 10072
+5 11135 10935
+6 12034 11787
+7 12231 11951
+8 12404 12087
+9 12471 12116
+10 12547 12148
+11 12591 12153
+12 12652 12170
+13 12688 12171
+14 12713 12171
+15 12731 12171
+16 12755 12171
+17 12771 12171
+18 12788 12171
+19 12796 12171
+20 12812 12171
+21 12823 12171
+22 12832 12171
+23 12840 12171
+24 12846 12171
+25 12850 12171
+26 12854 12171
+27 12857 12171
+28 12858 12171
+29 12858 12171
+30 12860 12171
+31 12860 12171
+32 12860 12171
+33 12860 12171
+34 12860 12171
+35 12860 12171
+36 12860 12171
+37 12860 12171
+38 12860 12171
+39 12860 12171
+40 12860 12171
+41 12860 12171
+42 12860 12171
+Checks (D=0..42 and 100000000): 565840; mismatches=0
+CELL 27 c: 12386 histogram pairs; neutral=12171; nonneutral sample=215; neighbor permutations=65536
+D all neutral
+0 6 6
+1 34 34
+2 273 273
+3 533 532
+4 813 812
+5 989 988
+6 1671 1670
+7 1997 1995
+8 2499 2496
+9 2732 2727
+10 3090 3083
+11 3224 3216
+12 4623 4610
+13 5075 5058
+14 5587 5565
+15 5737 5712
+16 6082 6051
+17 6161 6128
+18 7950 7903
+19 8396 8343
+20 8844 8778
+21 8934 8864
+22 9226 9149
+23 9268 9189
+24 11084 10990
+25 11474 11363
+26 11820 11697
+27 11871 11743
+28 12102 11962
+29 12136 11984
+30 12313 12139
+31 12333 12151
+32 12351 12165
+33 12358 12165
+34 12374 12169
+35 12376 12169
+36 12385 12171
+37 12385 12171
+38 12385 12171
+39 12385 12171
+40 12385 12171
+41 12385 12171
+42 12386 12171
+Checks (D=0..42 and 100000000): 544984; mismatches=0
+CELL 27 a D=0: 19/12171; 1/4 threads exact match
+CELL 27 a D=1: 391/12171; 1/4 threads exact match
+CELL 27 a D=2: 3885/12171; 1/4 threads exact match
+CELL 27 a D=3: 7412/12171; 1/4 threads exact match
+CELL 27 a D=13: 12171/12171; 1/4 threads exact match
+CELL 27 a D=42: 12171/12171; 1/4 threads exact match
+CELL 27 c D=0: 6/12171; 1/4 threads exact match
+CELL 27 c D=1: 34/12171; 1/4 threads exact match
+CELL 27 c D=2: 273/12171; 1/4 threads exact match
+CELL 27 c D=3: 532/12171; 1/4 threads exact match
+CELL 27 c D=13: 5058/12171; 1/4 threads exact match
+CELL 27 c D=42: 12171/12171; 1/4 threads exact match
+Example local_balance_14_5_0_a: exact match 1/4 threads
+Example local_balance_14_5_0_c: exact match 1/4 threads
+Example local_balance_18_6_0_a: exact match 1/4 threads
+Example local_balance_18_6_0_c: exact match 1/4 threads
+Example local_balance_19_6_0_a: exact match 1/4 threads
+Example local_balance_19_6_0_c: exact match 1/4 threads
+Example local_balance_21_6_0_a: exact match 1/4 threads
+Example local_balance_21_6_0_c: exact match 1/4 threads
+Example local_balance_24_7_0_a: exact match 1/4 threads
+Example local_balance_24_7_0_c: exact match 1/4 threads
+Example local_balance_25_7_0_a: exact match 1/4 threads
+Example local_balance_25_7_0_c: exact match 1/4 threads
+Example local_balance_27_8_0_a: exact match 1/4 threads
+Example local_balance_27_8_0_c: exact match 1/4 threads
+Example local_balance_53_32_0_a: exact match 1/4 threads
+Example local_balance_53_32_0_c: exact match 1/4 threads
+Example local_balance_7_4_0_a: exact match 1/4 threads
+Example local_balance_7_4_0_c: exact match 1/4 threads
+Missing direction, wrong N and negative D rejected.
